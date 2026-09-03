@@ -1,0 +1,17 @@
+{
+  "name": "revenue-rescue-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "seed": "node scripts/seed.js",
+    "train": "node scripts/train.js",
+    "verify": "node scripts/verify.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "revenue-rescue-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered revenue recovery system: detects revenue leakage, diagnoses root causes, predicts recovery probability, and recommends the highest-value recovery actions.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "node server/scripts/seed.js",
+    "train": "node server/scripts/train.js",
+    "api": "node server/index.js",
+    "dev": "node server/index.js",
+    "build": "npm --prefix client run build",
+    "verify": "node server/scripts/verify.js",
+    "start": "npm run seed && npm run train && node server/index.js"
+  }
+}
